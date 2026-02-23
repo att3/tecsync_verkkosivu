@@ -9,6 +9,7 @@
   <meta property="og:description" content="Tecsync rakentaa AI-pohjaisia ratkaisuja yritysten asiakaspalveluun ja myyntiin.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://tecsync.fi">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='80' font-family='monospace' font-weight='900'>T</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
@@ -27,12 +28,29 @@
   <!-- Hero -->
   <section class="hero">
     <div class="container">
-      <div class="hero__content">
-        <p class="label">Tecsync Oy</p>
-        <h1 class="hero__tagline">AI-ratkaisuja yritysten asiakaspalveluun ja myyntiin.</h1>
-        <p class="hero__sub">Rakennamme älykkäitä työkaluja jotka palvelevat asiakkaitasi vuorokauden ympäri, keräävät liidejä ja tehostavat myyntiä.</p>
-        <div class="hero__cta">
-          <a href="#yhteystiedot" class="btn">Ota yhteyttä</a>
+      <div class="hero__inner">
+        <div class="hero__content">
+          <p class="label">Tecsync Oy</p>
+          <h1 class="hero__tagline">AI-ratkaisuja yritysten asiakaspalveluun ja myyntiin.</h1>
+          <p class="hero__sub">Rakennamme älykkäitä työkaluja jotka palvelevat asiakkaitasi vuorokauden ympäri, keräävät liidejä ja tehostavat myyntiä.</p>
+          <div class="hero__ctas">
+            <a href="#yhteystiedot" class="btn">Ota yhteyttä</a>
+            <a href="#mita-teemme" class="btn btn--ghost">Lue lisää ↓</a>
+          </div>
+        </div>
+        <div class="hero__stats">
+          <div class="hero__stat">
+            <span class="hero__stat-value">50+</span>
+            <span class="hero__stat-label">Asiakasta</span>
+          </div>
+          <div class="hero__stat">
+            <span class="hero__stat-value">1M+</span>
+            <span class="hero__stat-label">Pyyntöä / kk</span>
+          </div>
+          <div class="hero__stat">
+            <span class="hero__stat-value">24/7</span>
+            <span class="hero__stat-label">Palvelu</span>
+          </div>
         </div>
       </div>
     </div>
@@ -75,56 +93,26 @@
     </div>
   </section>
 
-  <!-- Lukuja -->
-  <section class="numbers">
-    <div class="container">
-      <div class="numbers__grid">
-        <div class="number">
-          <div class="number__value">12+</div>
-          <div class="number__label">Asiakasta</div>
-        </div>
-        <div class="number">
-          <div class="number__value">5 000+</div>
-          <div class="number__label">Keskustelua</div>
-        </div>
-        <div class="number">
-          <div class="number__value">800+</div>
-          <div class="number__label">Liidiä kerätty</div>
-        </div>
-        <div class="number">
-          <div class="number__value">2024</div>
-          <div class="number__label">Perustettu</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- Tiimi -->
   <section class="team" id="tiimi">
     <div class="container">
       <p class="label">Tiimi</p>
       <h2 class="team__heading">Ihmiset Tecsyncin takana.</h2>
-      <div class="team__grid">
+      <p class="team__sub">Kaksi perustajaa ja kasvava verkosto osaajia.</p>
+      <div class="team__grid team__grid--two">
         <div class="member">
           <div class="member__photo"></div>
           <h3 class="member__name">Timo Koskela</h3>
-          <p class="member__role">Perustaja & Myynti</p>
-          <p class="member__bio">Vastaa asiakassuhteista ja liiketoiminnan kehittämisestä.</p>
-          <a href="#" class="member__linkedin">LinkedIn ↗</a>
+          <p class="member__role">Perustaja & Toimitusjohtaja</p>
+          <p class="member__bio">Vastaa asiakassuhteista, myynnistä ja liiketoiminnan kehittämisestä.</p>
+          <a href="https://www.linkedin.com/in/timo-koskela-731173178/" target="_blank" rel="noopener" class="member__linkedin">LinkedIn ↗</a>
         </div>
         <div class="member">
           <div class="member__photo"></div>
           <h3 class="member__name">Atte Hautamäki</h3>
-          <p class="member__role">Tekniikka</p>
-          <p class="member__bio">Vastaa tuotekehityksestä ja teknisestä arkkitehtuurista.</p>
-          <a href="#" class="member__linkedin">LinkedIn ↗</a>
-        </div>
-        <div class="member">
-          <div class="member__photo"></div>
-          <h3 class="member__name">[Nimi]</h3>
-          <p class="member__role">[Rooli]</p>
-          <p class="member__bio">[Kuvaus osaamisesta ja roolista tiimissä.]</p>
-          <a href="#" class="member__linkedin">LinkedIn ↗</a>
+          <p class="member__role">Perustaja & Tekniikka</p>
+          <p class="member__bio">Vastaa tuotekehityksestä, arkkitehtuurista ja teknisestä toteutuksesta.</p>
+          <a href="https://www.linkedin.com/in/atte-hautam%C3%A4ki-aa9740298/" target="_blank" rel="noopener" class="member__linkedin">LinkedIn ↗</a>
         </div>
       </div>
     </div>
@@ -137,7 +125,7 @@
         <p class="label">Sijoittajille</p>
         <h2 class="investors__heading">Kasva kanssamme.</h2>
         <p class="investors__text">
-          Tecsync hakee kasvurahoitusta vuonna 2025. AI-asiakaspalvelumarkkina kasvaa nopeasti ja haluamme skaalata ratkaisumme laajemmalle. Ota yhteyttä niin kerromme lisää.
+          Tecsync hakee kasvurahoitusta. AI-asiakaspalvelumarkkina kasvaa nopeasti ja tuotteemme on jo todistettu 50+ asiakkaan kanssa. Ota yhteyttä niin kerromme lisää.
         </p>
         <div class="investors__cta">
           <a href="mailto:timo.koskela@tecsync.fi?subject=Sijoitustiedustelu" class="btn btn--dark">Ota yhteyttä sijoitusasioissa</a>
@@ -165,7 +153,7 @@
             </div>
           </div>
         </div>
-        <form class="contact__form" name="yhteydenotto" method="POST" action="/kiitos/" data-netlify="true">
+        <form class="contact__form" name="yhteydenotto" method="POST" action="/kiitos.html" data-netlify="true">
           <input type="hidden" name="form-name" value="yhteydenotto">
           <div class="form__field">
             <label class="form__label" for="nimi">Nimi</label>
@@ -199,10 +187,10 @@
           <a href="#" class="logo">tecsync://</a>
           <p class="footer__company-name">Tecsync Oy</p>
           <div class="footer__info">
-            <p>Y-tunnus: [TÄYTÄ]</p>
-            <p><a href="mailto:timo.koskela@tecsync.fi">timo.koskela@tecsync.fi</a></p>
+            <p>Y-tunnus: 3201898-5</p>
+            <p>Seilitie 1 A 8, 90510 Oulu</p>
             <p><a href="tel:+358504999631">+358 50 4999631</a></p>
-            <p>[Osoite]</p>
+            <p><a href="mailto:timo.koskela@tecsync.fi">timo.koskela@tecsync.fi</a></p>
           </div>
         </div>
         <div>
@@ -211,13 +199,14 @@
             <li><a href="#mita-teemme">Mitä teemme</a></li>
             <li><a href="#tiimi">Tiimi</a></li>
             <li><a href="#sijoittajille">Sijoittajille</a></li>
+            <li><a href="#yhteystiedot">Yhteystiedot</a></li>
           </ul>
         </div>
         <div>
           <p class="footer__heading">Linkit</p>
           <ul class="footer__links">
             <li><a href="https://virtuaaliapuri.com" target="_blank" rel="noopener">VirtuaaliApuri</a></li>
-            <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://www.linkedin.com/company/tecsync" target="_blank" rel="noopener">LinkedIn</a></li>
           </ul>
         </div>
       </div>
@@ -228,7 +217,6 @@
   </footer>
 
   <script>
-    // Nav scroll effect
     var nav = document.getElementById('nav');
     window.addEventListener('scroll', function() {
       nav.classList.toggle('nav--scrolled', window.scrollY > 60);

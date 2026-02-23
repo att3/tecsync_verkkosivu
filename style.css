@@ -67,6 +67,13 @@ section {
   position: relative;
 }
 
+.hero__inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 80px;
+}
+
 .hero__content {
   max-width: 700px;
 }
@@ -87,9 +94,47 @@ section {
   line-height: 1.7;
 }
 
-.hero__cta {
+.hero__ctas {
   margin-top: 48px;
-  display: inline-block;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.hero__stats {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  flex-shrink: 0;
+}
+
+.hero__stat-value {
+  font-size: clamp(40px, 5vw, 56px);
+  font-weight: 900;
+  letter-spacing: -2px;
+  line-height: 1;
+}
+
+.hero__stat-label {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.5);
+  margin-top: 8px;
+}
+
+@media (max-width: 768px) {
+  .hero__inner {
+    flex-direction: column;
+    gap: 60px;
+  }
+
+  .hero__stats {
+    flex-direction: row;
+    gap: 32px;
+    flex-wrap: wrap;
+  }
 }
 
 /* Buttons */
@@ -112,6 +157,17 @@ section {
 .btn:hover {
   background: var(--white);
   color: var(--black);
+}
+
+.btn--ghost {
+  border-color: rgba(255,255,255,0.3);
+  color: rgba(255,255,255,0.7);
+}
+
+.btn--ghost:hover {
+  border-color: var(--white);
+  color: var(--white);
+  background: transparent;
 }
 
 .btn--dark {
@@ -239,6 +295,13 @@ section {
   letter-spacing: -1px;
 }
 
+.team__sub {
+  margin-top: 16px;
+  font-size: 18px;
+  color: #555;
+  line-height: 1.7;
+}
+
 .team__grid {
   margin-top: 64px;
   display: grid;
@@ -246,8 +309,13 @@ section {
   gap: 48px;
 }
 
+.team__grid--two {
+  grid-template-columns: repeat(2, 1fr);
+}
+
 @media (max-width: 768px) {
-  .team__grid { grid-template-columns: 1fr; gap: 40px; }
+  .team__grid,
+  .team__grid--two { grid-template-columns: 1fr; gap: 40px; }
 }
 
 .member__photo {
